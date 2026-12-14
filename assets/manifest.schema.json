@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "The Thirteenth Chime asset contract v1",
+  "type": "object",
+  "required": [
+    "version",
+    "format",
+    "units",
+    "axis",
+    "assets",
+    "materials"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "format": {
+      "const": "glTF 2.0"
+    },
+    "units": {
+      "const": "metres"
+    },
+    "axis": {
+      "const": "+Y up, +Z facing"
+    },
+    "assets": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/model"
+      }
+    },
+    "materials": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "base",
+          "normal",
+          "orm"
+        ],
+        "additionalProperties": {
+          "$ref": "#/$defs/path"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "path": {
+      "type": "string",
+      "pattern": "^(?!.*\\.\\.)[A-Za-z0-9_-][A-Za-z0-9_.\\-/]+$"
+    },
+    "names": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "file",
+        "role",
+        "scale",
+        "yaw"
+      ],
+      "properties": {
+        "file": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/path"
+            },
+            {
+              "pattern": "\\.glb$"
+            }
+          ]
+        },
+        "role": {
+          "enum": [
+            "actor",
+            "prop",
+            "mechanism",
+            "scenery"
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "yaw": {
+          "type": "number"
+        },
+        "variants": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "levels": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          }
+        },
+        "normalize": {
+          "const": "floor"
+        },
+        "source": {
+          "type": "string"
+        },
+        "pivot": {
+          "type": "string"
+        },
+        "pivots": {
+          "$ref": "#/$defs/names"
+        },
+        "sockets": {
+          "$ref": "#/$defs/names"
+        }
+      }
+    }
+  }
+}

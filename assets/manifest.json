@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "format": "glTF 2.0",
+  "units": "metres",
+  "axis": "+Y up, +Z facing",
+  "assets": {
+    "warden": {
+      "file": "glb/warden.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "actor",
+      "sockets": [
+        "Neck",
+        "Porcelain",
+        "The_Veil"
+      ],
+      "pivots": [
+        "Chime_"
+      ],
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "bell": {
+      "file": "glb/bell.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "prop",
+      "pivot": "suspension",
+      "levels": [
+        0
+      ]
+    },
+    "watch": {
+      "file": "glb/watch.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "prop",
+      "sockets": [
+        "Long",
+        "Short"
+      ],
+      "pivots": [
+        "Train_"
+      ],
+      "pivot": "dial"
+    },
+    "clock": {
+      "file": "glb/clock.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "mechanism",
+      "sockets": [
+        "Long",
+        "Short",
+        "Escapement"
+      ],
+      "pivot": "dial",
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    "altar": {
+      "file": "glb/altar.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery",
+      "levels": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "column": {
+      "file": "glb/column.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery"
+    },
+    "lantern": {
+      "file": "glb/lantern.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery"
+    },
+    "archivist": {
+      "file": "glb/archivist.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery",
+      "normalize": "floor",
+      "source": "gothic_statue",
+      "levels": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    "gate": {
+      "file": "glb/gate.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery",
+      "normalize": "floor",
+      "source": "large_iron_gate",
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    "rocks": {
+      "file": "glb/rocks.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery",
+      "variants": 6,
+      "source": "rock_moss_set_01"
+    },
+    "fern": {
+      "file": "glb/fern.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery",
+      "variants": 4,
+      "source": "fern_02"
+    },
+    "knight": {
+      "file": "glb/knight.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery",
+      "normalize": "floor",
+      "source": "horse_statue_01",
+      "levels": [
+        1
+      ]
+    },
+    "tenor": {
+      "file": "glb/tenor.glb",
+      "scale": 1,
+      "yaw": 0,
+      "role": "scenery",
+      "normalize": "floor",
+      "source": "marble_bust_01",
+      "levels": [
+        1
+      ]
+    },
+    "teacup": {
+      "file": "glb/teacup.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "normalize": "floor",
+      "levels": [
+        1
+      ],
+      "sockets": [
+        "Tea"
+      ]
+    },
+    "pot": {
+      "file": "glb/pot.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "normalize": "floor",
+      "levels": [
+        1
+      ],
+      "sockets": [
+        "Spout"
+      ]
+    },
+    "cake": {
+      "file": "glb/cake.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "normalize": "floor",
+      "levels": [
+        1
+      ]
+    },
+    "envelope": {
+      "file": "glb/envelope.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        0,
+        1,
+        2
+      ]
+    },
+    "gramophone": {
+      "file": "glb/gramophone.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "normalize": "floor",
+      "levels": [
+        1,
+        5
+      ],
+      "sockets": [
+        "Turntable",
+        "Music"
+      ]
+    },
+    "organ": {
+      "file": "glb/organ.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "normalize": "floor",
+      "levels": [
+        2
+      ],
+      "sockets": [
+        "KeyboardFocus",
+        "Cylinder"
+      ]
+    },
+    "chair": {
+      "file": "glb/chair.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "normalize": "floor",
+      "levels": [
+        1,
+        2,
+        5
+      ]
+    },
+    "candle": {
+      "file": "glb/candle.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "normalize": "floor",
+      "levels": [
+        1,
+        2,
+        5
+      ],
+      "sockets": [
+        "Flame"
+      ]
+    },
+    "willow": {
+      "file": "glb/willow.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        0,
+        1,
+        4,
+        5
+      ]
+    },
+    "roses": {
+      "file": "glb/roses.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    "moth": {
+      "file": "glb/moth.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sockets": [
+        "Wing_L",
+        "Wing_R"
+      ]
+    },
+    "chandelier": {
+      "file": "glb/chandelier.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        1,
+        2
+      ]
+    },
+    "balcony": {
+      "file": "glb/balcony.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        2
+      ]
+    },
+    "speculum": {
+      "file": "glb/speculum.glb",
+      "role": "prop",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        6
+      ],
+      "sockets": [
+        "Axis",
+        "Optic"
+      ]
+    },
+    "nightingale": {
+      "file": "glb/nightingale.glb",
+      "role": "actor",
+      "scale": 1,
+      "yaw": 0,
+      "levels": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "sockets": [
+        "Head",
+        "Ribs",
+        "Voice",
+        "Arm_L",
+        "Arm_R",
+        "Elbow_L",
+        "Elbow_R",
+        "Hand_L",
+        "Hand_R",
+        "Sash_L",
+        "Sash_R",
+        "Gift_L",
+        "Gift_R",
+        "Drop_L",
+        "Drop_R"
+      ]
+    }
+  },
+  "materials": {
+    "paving": {
+      "base": "pbr/paving-base.webp",
+      "normal": "pbr/paving-normal.webp",
+      "orm": "pbr/paving-orm.webp"
+    },
+    "cliff": {
+      "base": "pbr/cliff-base.webp",
+      "normal": "pbr/cliff-normal.webp",
+      "orm": "pbr/cliff-orm.webp"
+    },
+    "alloy": {
+      "base": "pbr/alloy-base.webp",
+      "normal": "pbr/alloy-normal.webp",
+      "orm": "pbr/alloy-orm.webp"
+    },
+    "marble": {
+      "base": "pbr/marble-base.webp",
+      "normal": "pbr/marble-normal.webp",
+      "orm": "pbr/marble-orm.webp"
+    },
+    "planks": {
+      "base": "pbr/planks-base.webp",
+      "normal": "pbr/planks-normal.webp",
+      "orm": "pbr/planks-orm.webp"
+    },
+    "bark": {
+      "base": "pbr/bark-base.webp",
+      "normal": "pbr/bark-normal.webp",
+      "orm": "pbr/bark-orm.webp"
+    },
+    "masonry": {
+      "base": "pbr/masonry-base.webp",
+      "normal": "pbr/masonry-normal.webp",
+      "orm": "pbr/masonry-orm.webp"
+    },
+    "humus": {
+      "base": "pbr/humus-base.webp",
+      "normal": "pbr/humus-normal.webp",
+      "orm": "pbr/humus-orm.webp"
+    },
+    "tile": {
+      "base": "pbr/tile-base.webp",
+      "normal": "pbr/tile-normal.webp",
+      "orm": "pbr/tile-orm.webp"
+    }
+  }
+}
